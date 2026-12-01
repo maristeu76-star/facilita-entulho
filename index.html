@@ -4,73 +4,244 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Facilita Entulho | Aluguel de Caçambas em Joinville - SC</title>
-    <meta name="description" content="Aluguel de caçambas estacionárias de 5m³ em Joinville. Entrega rápida, atendimento ágil pelo WhatsApp e destinação ecológica de resíduos de obra e reforma.">
+    <meta name="description" content="Aluguel de caçamba de entulho em Joinville com entrega rápida. Caçambas estacionárias de 5m³ para obras, reformas, limpeza e jardinagem. Peça orçamento pelo WhatsApp!">
+    <meta name="keywords" content="aluguel de caçamba de entulho, caçambas em joinville, caçambas de entulho perto de mim, caçamba de lixo, locação de caçamba joinville">
     <link rel="canonical" href="https://facilitaentulho.com.br" />
+    
+    <!-- Dados Estruturados LocalBusiness para reforçar SEO Local no Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Facilita Caçambas de Entulho",
+      "image": "https://facilitaentulho.com.br",
+      "telephone": "+55-47-3025-5009",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Joinville",
+        "addressRegion": "SC",
+        "addressCountry": "BR"
+      },
+      "areaServed": "Joinville e região",
+      "priceRange": "$$"
+    }
+    </script>
+
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-        body { color: #222; line-height: 1.6; background-color: #f8f9fa; }
-        header { background: #1a1a1a; color: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-        .logo { font-size: 1.5rem; font-weight: 800; color: #facc15; text-decoration: none; }
-        .btn-zap { background: #25D366; color: #fff; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; }
-        .btn-zap:hover { background: #1ebe5d; }
-        .hero { background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), #2b2b2b; color: #fff; text-align: center; padding: 80px 20px; }
-        .hero h1 { font-size: 2.4rem; max-width: 800px; margin: 0 auto 20px; color: #facc15; }
-        .hero p { font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px; color: #e5e7eb; }
-        .hero .btn-zap { font-size: 1.2rem; padding: 15px 32px; }
-        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; }
-        .card { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-top: 4px solid #facc15; }
-        .card h3 { margin-bottom: 10px; color: #111; }
-        .cta-box { background: #1a1a1a; color: #fff; text-align: center; padding: 50px 20px; border-radius: 12px; margin-top: 40px; }
-        .cta-box h2 { color: #facc15; margin-bottom: 15px; }
-        footer { background: #111; color: #9ca3af; text-align: center; padding: 30px 20px; font-size: 0.9rem; margin-top: 40px; }
+        :root {
+            --verde-escuro: #066839;
+            --verde-claro: #7ac143;
+            --verde-hover: #044d2a;
+            --fundo-claro: #f4f7f5;
+            --texto-escuro: #1f2937;
+            --branco: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; scroll-behavior: smooth; }
+        body { color: var(--texto-escuro); line-height: 1.6; background-color: var(--fundo-claro); }
+
+        /* Cabeçalho */
+        header { background: var(--branco); padding: 12px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+        .logo-area { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-area img { height: 52px; width: auto; object-fit: contain; }
+        .logo-text { font-size: 1.3rem; font-weight: 800; color: var(--verde-escuro); line-height: 1.1; }
+        .logo-text span { display: block; font-size: 0.75rem; color: #374151; font-weight: 700; letter-spacing: 0.5px; }
+
+        nav { display: flex; gap: 22px; align-items: center; }
+        nav a { text-decoration: none; color: var(--texto-escuro); font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
+        nav a:hover { color: var(--verde-escuro); }
+
+        .btn-zap { background: #25D366; color: var(--branco) !important; padding: 11px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; transition: 0.25s; box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3); }
+        .btn-zap:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+        /* Hero Principal */
+        .hero { background: linear-gradient(135deg, rgba(6, 104, 57, 0.95), rgba(4, 65, 36, 0.92)), url('img/fundo-obra.jpg') center/cover; color: var(--branco); text-align: center; padding: 85px 20px; }
+        .badge-local { background: rgba(122, 193, 67, 0.2); border: 1px solid var(--verde-claro); color: #d9f99d; padding: 6px 16px; border-radius: 50px; font-size: 0.85rem; font-weight: 700; display: inline-block; margin-bottom: 18px; }
+        .hero h1 { font-size: 2.5rem; max-width: 850px; margin: 0 auto 18px; line-height: 1.2; font-weight: 800; }
+        .hero h1 span { color: var(--verde-claro); }
+        .hero p { font-size: 1.15rem; max-width: 680px; margin: 0 auto 32px; color: #e5e7eb; }
+        .hero .btn-zap { font-size: 1.15rem; padding: 16px 34px; }
+
+        /* Seções Gerais */
+        .container { max-width: 1120px; margin: 0 auto; padding: 65px 20px; }
+        .section-title { text-align: center; margin-bottom: 45px; }
+        .section-title h2 { font-size: 2rem; color: var(--verde-escuro); margin-bottom: 10px; }
+        .section-title p { color: #4b5563; max-width: 650px; margin: 0 auto; }
+
+        /* Cards de Serviços */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .card { background: var(--branco); padding: 32px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-bottom: 4px solid var(--verde-claro); transition: 0.25s; }
+        .card:hover { transform: translateY(-4px); }
+        .card-icon { font-size: 2.2rem; margin-bottom: 14px; }
+        .card h3 { margin-bottom: 10px; color: var(--verde-escuro); font-size: 1.25rem; }
+
+        /* Galeria de Fotos e Vídeos (Pronta para você subir os arquivos no GitHub) */
+        .galeria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .media-box { background: #e5e7eb; border-radius: 10px; overflow: hidden; height: 220px; display: flex; align-items: center; justify-content: center; position: relative; border: 2px dashed #9ca3af; color: #4b5563; font-weight: 600; text-align: center; padding: 15px; }
+        .media-box img, .media-box video { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        /* Como Funciona */
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 20px; }
+        .step { background: var(--branco); padding: 25px; border-radius: 10px; text-align: center; border: 1px solid #e5e7eb; }
+        .step-num { background: var(--verde-escuro); color: var(--branco); width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; margin: 0 auto 12px; }
+
+        /* FAQ para SEO */
+        .faq-item { background: var(--branco); margin-bottom: 14px; border-radius: 8px; padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+        .faq-item h3 { color: var(--verde-escuro); font-size: 1.1rem; margin-bottom: 8px; }
+
+        /* Banner CTA Final */
+        .cta-box { background: linear-gradient(135deg, var(--verde-escuro), #044726); color: var(--branco); text-align: center; padding: 55px 25px; border-radius: 16px; margin-top: 30px; }
+        .cta-box h2 { color: var(--verde-claro); font-size: 2rem; margin-bottom: 14px; }
+        .cta-box p { font-size: 1.1rem; margin-bottom: 28px; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        /* Rodapé */
+        footer { background: #111827; color: #9ca3af; text-align: center; padding: 40px 20px; font-size: 0.9rem; margin-top: 50px; }
+        footer strong { color: var(--branco); }
+
+        /* Botão Flutuante WhatsApp */
+        .float-zap { position: fixed; bottom: 22px; right: 22px; background: #25D366; color: var(--branco); padding: 14px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,0.25); z-index: 999; display: flex; align-items: center; gap: 8px; transition: 0.2s; }
+        .float-zap:hover { background: #1ebe5d; transform: scale(1.05); }
+
+        @media (max-width: 768px) {
+            nav a:not(.btn-zap) { display: none; }
+            .hero h1 { font-size: 1.9rem; }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <a href="/" class="logo">FACILITA ENTULHO</a>
-        <a href="https://wa.me." class="btn-zap" target="_blank">Pedir Caçamba no WhatsApp</a>
+        <a href="#" class="logo-area">
+            <img src="logo.png" alt="Logo Facilita Caçambas de Entulho Joinville" onerror="this.style.display='none'">
+            <div class="logo-text">FACILITA <span>CAÇAMBAS DE ENTULHO</span></div>
+        </a>
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#como-funciona">Como Funciona</a>
+            <a href="#galeria">Frota e Obras</a>
+            <a href="#duvidas">Dúvidas</a>
+            <a href="https://wa.me." class="btn-zap" target="_blank">Pedir Orçamento</a>
+        </nav>
     </header>
 
     <section class="hero">
-        <h1>Aluguel de Caçambas em Joinville com Entrega Rápida</h1>
-        <p>Caçambas estacionárias padrão 5m³ para obras, reformas, limpeza de terrenos e jardinagem. Atendimento ágil e destinação 100% legalizada.</p>
-        <a href="https://wa.me." class="btn-zap" target="_blank">Solicitar Orçamento Agora</a>
+        <span class="badge-local">📍 Atendimento Rápido em Joinville e Região</span>
+        <h1>Aluguel de <span>Caçambas de Entulho</span> em Joinville com Entrega Ágil</h1>
+        <p>Caçambas estacionárias padrão 5m³ para obras, reformas, limpeza de terrenos e jardinagem. Atendimento direto pelo WhatsApp e descarte 100% ecológico.</p>
+        <a href="https://wa.me." class="btn-zap" target="_blank">💬 Solicitar Caçamba pelo WhatsApp</a>
     </section>
 
-    <div class="container">
-        <h2 style="text-align: center; font-size: 2rem; margin-bottom: 10px;">Por que escolher a Facilita Entulho?</h2>
-        <p style="text-align: center; color: #555;">Agilidade e compromisso do pedido até a retirada na sua obra.</p>
+    <section id="servicos" class="container">
+        <div class="section-title">
+            <h2>Soluções em Locação de Caçambas</h2>
+            <p>Atendemos residências, construtoras, comércios e condomínios em todos os bairros de Joinville.</p>
+        </div>
 
-        <div class="grid">
+        <div class="grid-3">
             <div class="card">
-                <h3>🚚 Entrega e Retirada Rápida</h3>
-                <p>Frota própria para atender todos os bairros de Joinville sem atrasar o cronograma da sua obra.</p>
+                <div class="card-icon">🏗️</div>
+                <h3>Obras e Reformas</h3>
+                <p>Caçambas de 5m³ ideais para caliça, tijolos, concreto, telhas, madeira e restos de demolição da sua construção.</p>
             </div>
             <div class="card">
-                <h3>📦 Caçambas Padrão 5m³</h3>
-                <p>Tamanho ideal para entulho de construção, demolição, restos de reforma, podas e limpeza geral.</p>
+                <div class="card-icon">🌿</div>
+                <h3>Limpeza e Jardinagem</h3>
+                <p>Remoção rápida de resíduos de limpeza de terrenos, podas de árvores, terra e entulho leve acumulado.</p>
             </div>
             <div class="card">
-                <h3>♻️ Destinação Ecológica</h3>
-                <p>Descarte responsável em áreas licenciadas, seguindo todas as normas ambientais vigentes.</p>
+                <div class="card-icon">♻️</div>
+                <h3>Destinação Legalizada</h3>
+                <p>Todo material recolhido é encaminhado para áreas licenciadas, garantindo segurança ambiental e tranquilidade para sua obra.</p>
             </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="container" style="padding-top: 10px;">
+        <div class="section-title">
+            <h2>Como funciona o aluguel da caçamba?</h2>
+            <p>Processo simples e sem burocracia do pedido até a retirada.</p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Peça pelo WhatsApp</h3>
+                <p>Informe o bairro de entrega em Joinville e o tipo de material da sua obra.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Entrega no Local</h3>
+                <p>Nossa equipe posiciona a caçamba com agilidade no horário combinado.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Carregamento</h3>
+                <p>Você utiliza a caçamba durante o período combinado respeitando o limite da borda.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">4</div>
+                <h3>Retirada e Descarte</h3>
+                <p>Avisou que encheu, nós retiramos e fazemos a destinação ecológica correta.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="container" style="padding-top: 10px;">
+        <div class="section-title">
+            <h2>Nossa Frota e Caçambas em Operação</h2>
+            <p>Equipamentos revisados e prontos para atender sua obra com pontualidade.</p>
+        </div>
+
+        <div class="galeria-grid">
+            <!-- Quando subir suas fotos na pasta img/ no GitHub, elas aparecem aqui automaticamente -->
+            <div class="media-box">
+                <img src="img/cacamba-1.jpg" alt="Caçamba estacionária 5m³ Facilita Entulho Joinville" onerror="this.parentElement.innerHTML='📸 Foto 1: Suba img/cacamba-1.jpg no GitHub'">
+            </div>
+            <div class="media-box">
+                <img src="img/cacamba-2.jpg" alt="Caminhão poliguindaste entrega de caçamba Joinville" onerror="this.parentElement.innerHTML='📸 Foto 2: Suba img/cacamba-2.jpg no GitHub'">
+            </div>
+            <div class="media-box">
+                <video controls poster="img/capa-video.jpg" onerror="this.parentElement.innerHTML='🎥 Vídeo: Suba videos/operacao.mp4 no GitHub'">
+                    <source src="videos/operacao.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section id="duvidas" class="container" style="padding-top: 10px;">
+        <div class="section-title">
+            <h2>Perguntas Frequentes sobre Caçambas</h2>
+        </div>
+
+        <div class="faq-item">
+            <h3>Qual o tamanho da caçamba de entulho?</h3>
+            <p>Trabalhamos com caçambas estacionárias padrão de <strong>5m³</strong>, o tamanho mais utilizado para obras residenciais, reformas comerciais e limpeza de terrenos.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Quais bairros de Joinville vocês atendem?</h3>
+            <p>Atendemos toda a cidade de Joinville - SC (Centro, América, Iririú, Aventureiro, Costa e Silva, Boa Vista, Vila Nova, Floresta, Anita Garibaldi e região). Chame no WhatsApp para consultar disponibilidade imediata.</p>
+        </div>
+        <div class="faq-item">
+            <h3>O que pode e o que não pode colocar na caçamba?</h3>
+            <p>Pode colocar entulho de obra (tijolos, concreto, argamassa, telhas, madeira, terra e podas). Não é permitido colocar lixo doméstico orgânico, pneus, tintas, solventes ou materiais químicos inflamáveis.</p>
         </div>
 
         <div class="cta-box">
-            <h2>Precisa de uma caçamba hoje?</h2>
-            <p style="margin-bottom: 25px;">Fale diretamente com nossa equipe pelo WhatsApp ou telefone: <strong>(47) 3025-5009</strong> / <strong>(47) 3027-2223</strong></p>
-            <a href="https://wa.me." class="btn-zap" target="_blank">Chamar no WhatsApp</a>
+            <h2>Precisa alugar uma caçamba hoje?</h2>
+            <p>Clique no botão abaixo e fale direto com nossa equipe de atendimento em Joinville: <strong>(47) 3025-5009</strong> / <strong>(47) 3027-2223</strong></p>
+            <a href="https://wa.me." class="btn-zap" target="_blank">💬 Chamar no WhatsApp Agora</a>
         </div>
-    </div>
+    </section>
 
     <footer>
-        <p><strong>Facilita Entulho - Locação de Caçambas Estacionárias</strong></p>
-        <p>CNPJ: 36.009.805/0001-43 | Joinville - SC</p>
-        <p>Telefones: (47) 3025-5009 | (47) 3027-2223</p>
+        <p><strong>Facilita Caçambas de Entulho</strong> — Locação de Caçambas Estacionárias em Joinville - SC</p>
+        <p>CNPJ: 36.009.805/0001-43 | Atendimento: (47) 3025-5009 | (47) 3027-2223</p>
     </footer>
+
+    <!-- Botão Flutuante de WhatsApp -->
+    <a href="https://wa.me." class="float-zap" target="_blank">
+        💬 Orçamento Rápido
+    </a>
 
 </body>
 </html>
-
