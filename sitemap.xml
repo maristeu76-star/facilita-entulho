@@ -2,7 +2,18 @@
 <urlset xmlns="http://sitemaps.org">
   <url>
     <loc>https://facilitaentulho.com.br</loc>
-    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://facilitaentulho.com.br</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://facilitaentulho.com.br</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://facilitaentulho.com.br</loc>
+    <priority>0.8</priority>
   </url>
 </urlset>
