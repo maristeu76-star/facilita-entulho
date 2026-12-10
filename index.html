@@ -13,17 +13,25 @@
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
+      "@id": "https://facilitaentulho.com.br/#empresa",
       "name": "Facilita Caçambas de Entulho",
-      "image": "https://facilitaentulho.com.br/img/logo.webp",
       "url": "https://facilitaentulho.com.br/",
+      "logo": "https://facilitaentulho.com.br/img/logo-facilita-cacamba-entulho.webp",
+      "image": "https://facilitaentulho.com.br/img/cacambas-entulho-joinville.webp",
       "telephone": "+55-47-3025-5009",
+      "taxID": "36.009.805/0001-43",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "R. Mato Grosso do Sul, 143 - Parque Guarani",
         "addressLocality": "Joinville",
         "addressRegion": "SC",
+        "postalCode": "89235-830",
         "addressCountry": "BR"
       },
-      "areaServed": "Joinville e região",
+      "areaServed": [
+        {"@type": "City", "name": "Joinville"},
+        {"@type": "City", "name": "Araquari"}
+      ],
       "priceRange": "$$"
     }
     </script>
@@ -112,8 +120,8 @@
 <body>
 
     <header>
-        <a href="#" class="logo-area">
-            <img src="/img/logo.webp" alt="Logo Facilita Caçambas de Entulho Joinville" onerror="this.style.display='none'">
+        <a href="/" class="logo-area">
+            <img src="/img/logo-facilita-cacamba-entulho.webp" width="50" height="50" alt="Logo Facilita Caçambas de Entulho Joinville">
             <div class="logo-text">FACILITA <span>CAÇAMBAS DE ENTULHO</span></div>
         </a>
                 <nav>
@@ -121,7 +129,7 @@
             <a href="/servicos/">Serviços</a>
             <a href="/sobre/">Sobre Nós</a>
             <a href="/blog/">Blog</a>
-            <a href="https://wa.me." class="btn-zap" target="_blank">Pedir Orçamento</a>
+            <a href="https://wa.me/554730255009?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="btn-zap" target="_blank">Pedir Orçamento</a>
         </nav>
 
     </header>
@@ -129,8 +137,8 @@
     <section class="hero">
         <span class="badge-local">📍 Atendimento Rápido em Joinville e Região</span>
         <h1>Aluguel de <span>Caçambas de Entulho</span> em Joinville com Entrega Ágil</h1>
-        <p>Caçambas estacionárias padrão 5m³ para obras, reformas, limpeza de terrenos e jardinagem. Atendimento direto pelo WhatsApp e descarte 100% ecológico.</p>
-        <a href="https://wa.me." class="btn-zap" target="_blank">💬 Solicitar Caçamba pelo WhatsApp</a>
+        <p>Caçambas estacionárias de vários tamanhos para obras, reformas, limpeza de terrenos e jardinagem. Atendimento direto pelo WhatsApp e descarte 100% ecológico.</p>
+        <a href="https://wa.me/554730255009?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="btn-zap" target="_blank">💬 Solicitar Caçamba pelo WhatsApp</a>
     </section>
 
     <section id="servicos" class="container">
@@ -195,16 +203,21 @@
         </div>
 
         <div class="galeria-grid">
-            <!-- Quando subir suas fotos na pasta img/ no GitHub, elas aparecem aqui automaticamente -->
             <div class="media-box">
-                <img src="/img/cacamba-1.jpg" alt="Caçamba estacionária 5m³ Facilita Entulho Joinville" onerror="this.parentElement.innerHTML='📸 Foto 1: Suba img/cacamba-1.jpg no GitHub'">
+                <img src="/img/cacambas-entulho-joinville.webp" alt="Caçambas de entulho amarelas da Facilita prontas para entrega em Joinville" width="1600" height="1200" loading="lazy">
             </div>
             <div class="media-box">
-                <img src="/img/cacamba-2.jpg" alt="Caminhão poliguindaste entrega de caçamba Joinville" onerror="this.parentElement.innerHTML='📸 Foto 2: Suba img/cacamba-2.jpg no GitHub'">
+                <img src="/img/caminhao-carregando-cacambas-entulho.webp" alt="Caminhão poliguindaste da Facilita carregando caçamba de entulho" width="1600" height="1200" loading="lazy">
             </div>
             <div class="media-box">
-                <video controls poster="img/capa-video.jpg" onerror="this.parentElement.innerHTML='🎥 Vídeo: Suba videos/operacao.mp4 no GitHub'">
-                    <source src="/videos/operacao.mp4" type="video/mp4">
+                <img src="/img/remocao-cacamba-entulho-joinville.webp" alt="Remoção de caçamba de entulho cheia em obra de Joinville" width="1600" height="1200" loading="lazy">
+            </div>
+            <div class="media-box">
+                <img src="/img/caminhao-cacambas-facilita-joinville.webp" alt="Frota própria: caminhão e caçambas da Facilita Caçambas de Entulho" width="1600" height="1200" loading="lazy">
+            </div>
+            <div class="media-box">
+                <video controls preload="none" poster="/img/capa-video-cacamba.webp" title="Carregamento de caçamba de entulho em Joinville">
+                    <source src="/videos/carregamento-cacamba-entulho-joinville.mp4" type="video/mp4">
                 </video>
             </div>
         </div>
@@ -217,11 +230,11 @@
 
         <div class="faq-item">
             <h3>Qual o tamanho da caçamba de entulho?</h3>
-            <p>Trabalhamos com caçambas estacionárias padrão de <strong>5m³</strong>, o tamanho mais utilizado para obras residenciais, reformas comerciais e limpeza de terrenos.</p>
+            <p>Trabalhamos com caçambas estacionárias de vários tamanhos, incluindo a de <strong>5m³</strong>, a mais usada em obras residenciais, reformas comerciais e limpeza de terrenos. Chame no WhatsApp que indicamos o tamanho ideal.</p>
         </div>
         <div class="faq-item">
             <h3>Quais bairros de Joinville vocês atendem?</h3>
-            <p>Atendemos toda a cidade de Joinville - SC (Centro, América, Iririú, Aventureiro, Costa e Silva, Boa Vista, Vila Nova, Floresta, Anita Garibaldi e região). Chame no WhatsApp para consultar disponibilidade imediata.</p>
+            <p>Atendemos toda a cidade de Joinville - SC e também Araquari (Centro, América, Iririú, Aventureiro, Costa e Silva, Boa Vista, Vila Nova, Floresta, Anita Garibaldi e região). Chame no WhatsApp para consultar disponibilidade imediata.</p>
         </div>
         <div class="faq-item">
             <h3>O que pode e o que não pode colocar na caçamba?</h3>
@@ -231,17 +244,18 @@
         <div class="cta-box">
             <h2>Precisa alugar uma caçamba hoje?</h2>
             <p>Clique no botão abaixo e fale direto com nossa equipe de atendimento em Joinville: <strong>(47) 3025-5009</strong> / <strong>(47) 3027-2223</strong></p>
-            <a href="https://wa.me." class="btn-zap" target="_blank">💬 Chamar no WhatsApp Agora</a>
+            <a href="https://wa.me/554730255009?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="btn-zap" target="_blank">💬 Chamar no WhatsApp Agora</a>
         </div>
     </section>
 
     <footer>
         <p><strong>Facilita Caçambas de Entulho</strong> — Locação de Caçambas Estacionárias em Joinville - SC</p>
-        <p>CNPJ: 36.009.805/0001-43 | Atendimento: (47) 3025-5009 | (47) 3027-2223</p>
+        <p>R. Mato Grosso do Sul, 143 - Parque Guarani, Joinville - SC, 89235-830</p>
+        <p>CNPJ: 36.009.805/0001-43 | WhatsApp: (47) 3025-5009 | (47) 3027-2223</p>
     </footer>
 
     <!-- Botão Flutuante de WhatsApp -->
-    <a href="https://wa.me." class="float-zap" target="_blank">
+    <a href="https://wa.me/554730255009?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="float-zap" target="_blank">
         💬 Orçamento Rápido
     </a>
 
