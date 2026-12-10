@@ -28,7 +28,10 @@
         ul { margin-left: 20px; margin-top: 10px; }
         li { margin-bottom: 8px; }
         footer { background: #111827; color: #9ca3af; text-align: center; padding: 35px 20px; margin-top: 40px; }
-        @media (max-width: 768px) { nav a:not(.btn-zap) { display: none; } }
+        @media (max-width: 768px) { header nav a:not(.btn-zap) { display: none; } }
+        .float-zap { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; padding: 14px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 999; }
+        @media (max-width: 760px) { header nav a:not(.btn-zap) { display:none; } }
+        .footer-nap a { color:#d1d5db; } footer p { margin-bottom: 6px; }
     </style>
 </head>
 <body>
@@ -40,9 +43,11 @@
         <nav>
             <a href="/">Início</a>
             <a href="/servicos/">Serviços</a>
-            <a href="/sobre/">Sobre Nós</a>
-            <a href="/blog/">Blog</a>
-            <a href="https://wa.me/554730255009?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="btn-zap" target="_blank">Pedir Orçamento</a>
+            <a href="/aluguel-de-cacamba-araquari/">Araquari</a>
+            <a href="/blog/">Guia</a>
+            <a href="/sobre/">Sobre</a>
+            <a href="/contato/">Contato</a>
+            <a href="https://wa.me/554730255009?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." rel="noopener" class="btn-zap" target="_blank">Pedir Orçamento</a>
         </nav>
     </header>
 
@@ -55,7 +60,7 @@
         <div class="grid-2">
             <div class="box">
                 <h2>🏗️ Caçamba Estacionária 5m³ para Obras</h2>
-                <p>Ideal para construções residenciais, reformas comerciais, troca de piso, telhados e pequenas demolições. Entrega e retirada programada para não atrapalhar o andamento da sua equipe.</p>
+                <p>Ideal para construções residenciais, reformas comerciais, troca de piso, telhados e pequenas demolições. Entrega e retirada programada para não atrapalhar o andamento da sua equipe. <a href="/blog/tamanho-de-cacamba-de-entulho/">Por que 5m³ é o tamanho padrão?</a></p>
             </div>
             <div class="box">
                 <h2>🌿 Limpeza de Terrenos e Podas</h2>
@@ -89,7 +94,10 @@
     </div>
 
     <footer>
-        <p><strong>Facilita Caçambas de Entulho</strong> | CNPJ: 36.009.805/0001-43 | Joinville - SC</p>
+        <p><strong>Facilita Caçambas de Entulho</strong> — Aluguel de caçamba de entulho em Joinville e Araquari - SC</p>
+        <p class="footer-nap">R. Mato Grosso do Sul, 143 - Parque Guarani, Joinville - SC, 89235-830 · WhatsApp <a href="https://wa.me/554730255009?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." target="_blank" rel="noopener">(47) 3025-5009</a> · (47) 3027-2223</p>
+        <p>CNPJ: 36.009.805/0001-43 · <a href="/contato/" style="color:#d1d5db">Contato</a> · <a href="/sobre/" style="color:#d1d5db">Sobre</a></p>
     </footer>
+    <a href="https://wa.me/554730255009?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ca%C3%A7amba%20em%20Joinville." class="float-zap" target="_blank" rel="noopener">💬 Orçamento Rápido</a>
 </body>
 </html>
