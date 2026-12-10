@@ -32,7 +32,8 @@
         {"@type": "City", "name": "Joinville"},
         {"@type": "City", "name": "Araquari"}
       ],
-      "priceRange": "$$"
+      "priceRange": "$$",
+      "sameAs": ["https://maps.google.com/?cid=12803789752494962370"]
     }
     </script>
 
@@ -86,7 +87,7 @@
 
         /* Galeria de Fotos e Vídeos (Pronta para você subir os arquivos no GitHub) */
         .galeria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-        .media-box { background: #e5e7eb; border-radius: 10px; overflow: hidden; height: 220px; display: flex; align-items: center; justify-content: center; position: relative; border: 2px dashed #9ca3af; color: #4b5563; font-weight: 600; text-align: center; padding: 15px; }
+        .media-box { background: #111827; border-radius: 12px; overflow: hidden; height: 240px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
         .media-box img, .media-box video { width: 100%; height: 100%; object-fit: cover; display: block; }
 
         /* Como Funciona */
@@ -115,6 +116,11 @@
             nav a:not(.btn-zap) { display: none; }
             .hero h1 { font-size: 1.9rem; }
         }
+        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .review-card { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-top: 4px solid var(--verde-claro); margin: 0; }
+        .review-stars { color: #f5b301; font-size: 1.2rem; letter-spacing: 2px; margin-bottom: 10px; }
+        .review-card blockquote { font-style: italic; margin: 0 0 12px; }
+        .review-card figcaption { font-weight: 700; color: var(--verde-escuro); font-size: .9rem; }
     </style>
 </head>
 <body>
@@ -221,6 +227,46 @@
                 </video>
             </div>
         </div>
+    </section>
+
+    <section id="avaliacoes" class="container" style="padding-top: 10px;">
+        <div class="section-title">
+            <h2>O Que Nossos Clientes de Joinville Dizem</h2>
+            <p>Nota 5,0 no Google com 23 avaliações de clientes reais.</p>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Facilita caçambas é nosso parceiro de muitos anos com ótimo atendimento e prontidão sempre que é solicitado. Recomendo!”</blockquote>
+                <figcaption>Teixeira Aço Estrutural · Google</figcaption>
+            </figure>
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Uso muito o serviço da FACILITA. Sempre prestativo e educado. E nos ajuda muito com o descarte de materiais e sobras. Recomendo.”</blockquote>
+                <figcaption>Tiago M. · Google</figcaption>
+            </figure>
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Empresa ponta firme. Trouxe no horário combinado e recolheu no horário combinado. Super recomendo.”</blockquote>
+                <figcaption>Cliente Google · Google</figcaption>
+            </figure>
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Empresa top no atendimento. Motorista atencioso e pontual. Empresa confiável.”</blockquote>
+                <figcaption>Denis S. · Google</figcaption>
+            </figure>
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Empresa muito boa. Tem compromisso com o cliente. Recomendo.”</blockquote>
+                <figcaption>Bruno S. · Google</figcaption>
+            </figure>
+            <figure class="review-card">
+                <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>“Muito bem atendido, entregue conforme agendamento.”</blockquote>
+                <figcaption>Joelson B. · Google</figcaption>
+            </figure>
+        </div>
+        <p style="text-align:center;margin-top:20px;"><a href="https://maps.google.com/?cid=12803789752494962370" target="_blank" rel="noopener" style="color:var(--verde-escuro);font-weight:700;">Ver todas as avaliações no Google →</a></p>
     </section>
 
     <section id="duvidas" class="container" style="padding-top: 10px;">
